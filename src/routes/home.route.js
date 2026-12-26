@@ -1,7 +1,7 @@
 const express = require ('express');
-const router = express.Route();
-const get_home = require('./src/controllers/home.logic')
+const router = express.Router();
+const get_home = require('../controllers/home.logic')
 
-router.get('/'(req,res), get_home);
+router.get('/home', get_home);
 
 module.exports = router;
